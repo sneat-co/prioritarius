@@ -8,8 +8,8 @@ github.com/dal-go/record v0.1.6-0.20261201094123-a7001b3b931a h1:2Nx+YDFp67QSudM
 github.com/dal-go/record v0.1.6-0.20261201094123-a7001b3b931a/go.mod h1:8yuL/qjLpoIv+SGjw9MHcZFv5VRAq5+4sWCqmpC0iVM=
 github.com/mschoch/smat v0.2.0 h1:8imxQsjDm8yFEAVBe7azKmKSgzSkZXDuKkSq9374khM=
 github.com/mschoch/smat v0.2.0/go.mod h1:kc9mz7DoBKqDyiRL7VZN8KvXQMWeTaVnttLRXOlotKw=
-github.com/sneat-co/sneat-go-core v0.91.11 h1:nMkoEZHTXWHBcSux/tX4Ly7FyPOTYSsecWvp6RujAeI=
-github.com/sneat-co/sneat-go-core v0.91.11/go.mod h1:n1eQ4yG4tNRXoTHoLj+/Ifxhx7qSMF4tR4INyBv4I2Q=
+github.com/sneat-co/sneat-go-core v0.91.12 h1:/rC+8SLVTq7WtizbguU3h+oYVymuhyf+/zEOp/KicfY=
+github.com/sneat-co/sneat-go-core v0.91.12/go.mod h1:NF3c+rTzFwX4tAVtM532n27hOQpnV9vhxBquHYr28+4=
 github.com/stretchr/testify v1.12.1 h1:EuwCh5fleGS7H32xRwO3wRGT7DxrDhLAT6FF8MpWDWE=
 github.com/stretchr/testify v1.12.1/go.mod h1:MDEgiDPPsNp5cuIrHPPCyornHKgEVbtFUmoNlxoYthg=
 github.com/strongo/analytics v0.2.16 h1:Rx84/a5Z6JRP4V0zER9NNTubgmPmsYqDkLhCEbqBoIk=
