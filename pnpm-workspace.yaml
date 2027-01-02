@@ -1,6 +1,6 @@
 overrides:
   esbuild: ^0.28.2
-  launch-editor: ^2.14.2
+  launch-editor: ^3.0.0
   # zone.js is already fully dropped here (no devDependency, no resolution
   # anywhere in the lockfile). This override is defense-in-depth for the
   # canonical extension template: @angular/core, @ionic/angular, and
@@ -77,14 +77,14 @@ overrides:
   '@vitest/ui': '>=4.1.0'
   form-data: '>=4.0.6'
   vite: '^8.2.4'
-  vitest: '^4.1.12'
+  vitest: '^5.0.0'
   http-proxy-middleware: '>=3.0.7'
-  'js-yaml@3': '^3.15.2'
-  'js-yaml@4': '^4.3.2'
+  'js-yaml@3': '^5.0.0'
+  'js-yaml@4': '^5.0.0'
   postcss: '>=8.5.10'
   qs: '>=6.15.2'
   tmp: '>=0.2.7'
-  'undici@7': '^7.30.1'
+  'undici@7': '^8.0.0'
   'undici@8': '^8.12.2'
   uuid: '>=11.1.1'
   webpack-dev-server: '>=5.2.5'
